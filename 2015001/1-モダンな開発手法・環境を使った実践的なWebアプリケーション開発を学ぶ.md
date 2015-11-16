@@ -4,6 +4,7 @@
 ### [環境のセットアップ](https://github.com/hiroshima-arc/hiroshima-arc.github.com/wiki/1.1-%E7%92%B0%E5%A2%83%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)
 + GitHubアカウントを作る
 + クラウドIDE用アカウントを作る
++ 学習サイトのアカウントを作る
 
 ### [Linuxの基礎](https://github.com/hiroshima-arc/hiroshima-arc.github.com/wiki/1.2-Linux%E3%81%AE%E5%9F%BA%E7%A4%8E)
 #### 入門編
