@@ -18,6 +18,8 @@
 1. Gitチームワーク
 
 ### [Rubyの基礎](https://github.com/hiroshima-arc/hiroshima-arc.github.com/wiki/1.4-Ruby%E3%81%AE%E5%9F%BA%E7%A4%8E)
+#### 入門編
+#### 実践編
 1. Hello,Ruby
 1. 変数と定数
 1. 条件分岐と真偽値
