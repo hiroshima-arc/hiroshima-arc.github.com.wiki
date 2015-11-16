@@ -6,12 +6,16 @@
 + クラウドIDE用アカウントを作る
 
 ### [Linuxの基礎](https://github.com/hiroshima-arc/hiroshima-arc.github.com/wiki/1.2-Linux%E3%81%AE%E5%9F%BA%E7%A4%8E)
+#### 入門編
+#### 実践編
 1. ファイルシステム
 1. ファイルシステム操作
 1. リダイレクトインプット・アウトプット
 1. 環境設定
 
 ### [Gitの基礎](https://github.com/hiroshima-arc/hiroshima-arc.github.com/wiki/1.3-Git%E3%81%AE%E5%9F%BA%E7%A4%8E)
+#### 入門編
+#### 実践編
 1. Gitの基本フロー
 1. Gitでの追跡方法
 1. Gitブランチ
