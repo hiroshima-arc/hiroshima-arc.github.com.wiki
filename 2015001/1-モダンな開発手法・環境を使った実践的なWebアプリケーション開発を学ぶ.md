@@ -23,7 +23,7 @@
 
 ### [Rubyの基礎](https://github.com/hiroshima-arc/hiroshima-arc.github.com/wiki/1.4-Ruby%E3%81%AE%E5%9F%BA%E7%A4%8E)
 #### 入門編
-1. Rubyとはなにか？ (01:57)
+1.  #01 Rubyとはなにか？ (01:57)
 1.  #02 はじめてのRuby (02:54)
 1.  #03 変数と定数を使ってみよう (02:42)
 1.  #04 オブジェクト､メソッド､クラス (02:32)
