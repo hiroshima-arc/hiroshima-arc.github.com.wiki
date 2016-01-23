@@ -17,6 +17,10 @@ Todo管理アプリケーションを題材とした課題（タスク）を通�
 
 ## [振り返り](https://github.com/hiroshima-arc/hiroshima-arc.github.com/wiki/3.3-%E3%81%B5%E3%82%8A%E3%81%8B%E3%81%88%E3%82%8A)
 
++ Keep
++ Problem
++ Try
+
 ## 参照
 
 + [deivid-rodriguez/pry-byebug](https://github.com/deivid-rodriguez/pry-byebug)
