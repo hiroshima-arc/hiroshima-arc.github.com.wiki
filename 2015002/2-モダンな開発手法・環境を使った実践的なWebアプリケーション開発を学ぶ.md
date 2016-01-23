@@ -7,8 +7,9 @@ Todo管理アプリケーションを題材とした課題（タスク）を通�
 
 + [ZenHubをインストールする](https://www.zenhub.io/)
 
-## [開発環境セットアップ](https://github.com/hiroshima-arc/hiroshima-arc.github.com/wiki/2.1-%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)
+## 実践
+### [開発環境セットアップ](https://github.com/hiroshima-arc/hiroshima-arc.github.com/wiki/2.1-%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)
 
-## [Todo管理アプリケーション](https://github.com/hiroshima-arc/hiroshima-arc.github.com/wiki/2.2-Todo%E7%AE%A1%E7%90%86%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3)
+### [Todo管理アプリケーション](https://github.com/hiroshima-arc/hiroshima-arc.github.com/wiki/2.2-Todo%E7%AE%A1%E7%90%86%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3)
 
 ## [振り返り](https://github.com/hiroshima-arc/hiroshima-arc.github.com/wiki/2.3-%E3%81%B5%E3%82%8A%E3%81%8B%E3%81%88%E3%82%8A)
