@@ -11,13 +11,13 @@ Todo管理アプリケーションを題材とした課題（タスク）を通�
 
 + [アプリケーションの実行設定をする](https://github.com/hiroshima-arc/hiroshima-arc.github.com/wiki/3.1.1-%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%AE%9F%E8%A1%8C%E8%A8%AD%E5%AE%9A%E3%82%92%E3%81%99%E3%82%8B)
 
-+ テストの実行設定をする
++ [テストの実行設定をする](https://github.com/hiroshima-arc/hiroshima-arc.github.com/wiki/4.1.1-%E3%83%86%E3%82%B9%E3%83%88%E3%81%AE%E5%AE%9F%E8%A1%8C%E8%A8%AD%E5%AE%9A%E3%82%92%E3%81%99%E3%82%8B)
 
-+ Rspecのオプションを設定する
++ [Rspecのオプションを設定する](https://github.com/hiroshima-arc/hiroshima-arc.github.com/wiki/4.1.2-Rspec%E3%81%AE%E3%82%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8B)
 
-### Todo管理アプリケーション
+### [Todo管理アプリケーション](https://github.com/hiroshima-arc/hiroshima-arc.github.com/wiki/4.2-Todo%E7%AE%A1%E7%90%86%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3)
 
-+ アプリケーションをテストする
++ [アプリケーションをテストする](https://github.com/hiroshima-arc/hiroshima-arc.github.com/wiki/4.2.1-%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%92%E3%83%86%E3%82%B9%E3%83%88%E3%81%99%E3%82%8B)
 
 ## 振り返り
 
@@ -27,3 +27,4 @@ Todo管理アプリケーションを題材とした課題（タスク）を通�
 
 ## 参照
 
++ [Rspec](https://relishapp.com/rspec/)
