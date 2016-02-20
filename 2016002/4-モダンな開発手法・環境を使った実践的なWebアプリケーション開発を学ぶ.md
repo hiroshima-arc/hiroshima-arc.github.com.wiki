@@ -19,6 +19,8 @@ Todo管理アプリケーションを題材とした課題（タスク）を通�
 
 + [アプリケーションをテストする](https://github.com/hiroshima-arc/hiroshima-arc.github.com/wiki/4.2.1-%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%92%E3%83%86%E3%82%B9%E3%83%88%E3%81%99%E3%82%8B)
 
++ テストと開発データベースを分離する
+
 ## [振り返り](https://github.com/hiroshima-arc/hiroshima-arc.github.com/wiki/4.3-%E3%81%B5%E3%82%8A%E3%81%8B%E3%81%88%E3%82%8A)
 
 + Keep
