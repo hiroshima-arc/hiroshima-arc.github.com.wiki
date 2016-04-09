@@ -7,17 +7,17 @@ Todo管理アプリケーションを題材にRubyツールの活用方法を学
 
 ## 実践
 
-### [開発レポジトリのチェックアウト](https://github.com/hiroshima-arc/hiroshima-arc.github.com/wiki/4.1-%E9%96%8B%E7%99%BA%E3%83%AC%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA%E3%81%AE%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%82%A2%E3%82%A6%E3%83%88)
+### [開発レポジトリのチェックアウト](https://github.com/hiroshima-arc/hiroshima-arc.github.com/wiki/5.1-%E9%96%8B%E7%99%BA%E3%83%AC%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA%E3%81%AE%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%82%A2%E3%82%A6%E3%83%88)
 
-### [Todo管理アプリケーション](https://github.com/hiroshima-arc/hiroshima-arc.github.com/wiki/4.2-Todo%E7%AE%A1%E7%90%86%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3)
+### [Todo管理アプリケーション](https://github.com/hiroshima-arc/hiroshima-arc.github.com/wiki/5.2-Todo%E7%AE%A1%E7%90%86%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3)
 
-+ [パッケージ管理ツールの使い方]()
++ [パッケージ管理ツールの使い方](https://github.com/hiroshima-arc/hiroshima-arc.github.com/wiki/5.2.1-%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%E7%AE%A1%E7%90%86%E3%83%84%E3%83%BC%E3%83%AB%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
 
-+ [タスク管理ツールの活用]()
++ [タスク管理ツールの活用](https://github.com/hiroshima-arc/hiroshima-arc.github.com/wiki/5.2.2-%E3%82%BF%E3%82%B9%E3%82%AF%E7%AE%A1%E7%90%86%E3%83%84%E3%83%BC%E3%83%AB%E3%81%AE%E6%B4%BB%E7%94%A8)
 
-+ [ドキュメントツールの活用]()
++ [ドキュメントツールの活用](https://github.com/hiroshima-arc/hiroshima-arc.github.com/wiki/5.2.3-%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%83%84%E3%83%BC%E3%83%AB%E3%81%AE%E6%B4%BB%E7%94%A8)
 
-## [振り返り](https://github.com/hiroshima-arc/hiroshima-arc.github.com/wiki/4.3-%E3%81%B5%E3%82%8A%E3%81%8B%E3%81%88%E3%82%8A)
+## [振り返り](https://github.com/hiroshima-arc/hiroshima-arc.github.com/wiki/5.3-%E3%81%B5%E3%82%8A%E3%81%8B%E3%81%88%E3%82%8A)
 
 + Keep
 + Problem
